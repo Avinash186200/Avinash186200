@@ -83,6 +83,7 @@ Video walkthrough of these repos: [A Tour of My AI and ML Projects: AI Agents, R
 | [job-application-tracker](https://github.com/Avinash186200/job-application-tracker) | A small CLI to track job applications: SQLite store, de-duplication, status pipeline, follow-ups and a weekly response-rate report |
 | [script-to-video-engine](https://github.com/Avinash186200/script-to-video-engine) | Generative tooling I built for my course: a lesson script becomes a narrated video, Shorts and thumbnails |
 | [docker-from-scratch](https://github.com/Avinash186200/docker-from-scratch) | Docker end to end: 18 chapters from basics to internals, 8 labs, 78 interview questions, a real disk-full incident, and a tested Dockerfile linter |
+| [docker-compose-production-stack](https://github.com/Avinash186200/docker-compose-production-stack) | Production-style Compose stack: FastAPI, Postgres, Nginx TLS, healthchecks, backup and restore, hardening, and a CI smoke test over HTTPS |
 
 ## Earlier ML work (2020 to 2021)
 
