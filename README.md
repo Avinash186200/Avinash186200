@@ -84,7 +84,8 @@ Video walkthrough of these repos: [A Tour of My AI and ML Projects: AI Agents, R
 | [script-to-video-engine](https://github.com/Avinash186200/script-to-video-engine) | Generative tooling I built for my course: a lesson script becomes a narrated video, Shorts and thumbnails |
 | [docker-from-scratch](https://github.com/Avinash186200/docker-from-scratch) | Docker end to end: 18 chapters from basics to internals, 8 labs, 78 interview questions, a real disk-full incident, and a tested Dockerfile linter |
 | [docker-compose-production-stack](https://github.com/Avinash186200/docker-compose-production-stack) | Production-style Compose stack: FastAPI, Postgres, Nginx TLS, healthchecks, backup and restore, hardening, and a CI smoke test over HTTPS |
-| [delivery-route-optimizer](https://github.com/Avinash186200/delivery-route-optimizer) | Delivery routes from one warehouse under truck capacity and driving hours: my original farthest-first sweep with secondary trips, rebuilt next to Clarke-Wright, local search, a genetic algorithm with optimal split and ALNS, benchmarked on synthetic data |
+| [kubernetes-from-scratch](https://github.com/Avinash186200/kubernetes-from-scratch) | The same kind of app taken to Kubernetes step by step on a local kind cluster: probes, Ingress, HPA, NetworkPolicy, Postgres StatefulSet, backup CronJob and kustomize overlays, run end to end in CI |
+| [delivery-route-optimizer](https://github.com/Avinash186200/delivery-route-optimizer) | Delivery routes from one warehouse under truck capacity and driving hours: my original farthest-first sweep with secondary trips, rebuilt next to Clarke-Wright, local search, a genetic algorithm with optimal split and ALNS, now with store time windows and mixed truck sizes, benchmarked on synthetic data |
 
 ## Earlier ML work (2020 to 2021)
 
